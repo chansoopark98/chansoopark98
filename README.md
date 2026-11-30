@@ -3,7 +3,7 @@
 <h1 align="left">Chansoo Park (chansoopark98) 👋</h1>
 
 <p align="left">
-AI Lead @ <b>SERDIC</b> · Visual SLAM · 3D Reconstruction · Computer Vision · DL Optimization
+CTO at SERDIC @ <b>SERDIC</b> · Visual SLAM · 3D Reconstruction · Computer Vision · DL Optimization
 </p>
 
 <p align="left">
