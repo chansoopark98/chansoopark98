@@ -18,7 +18,9 @@ AI Lead @ <b>SERDIC</b> · Visual SLAM · 3D Reconstruction · Computer Vision �
 ---
 
 ## 👨‍💻 About
+- 🏢 **CTO @ SERDIC**
 - 🏢 **AI Lead @ SERDIC**
+- 🏢 **AI Researcher @ TSP XR**
 - 🎓 **M.S.** Plasma Bio Display, **KwangWoon University**
 - 🎓 **B.S.** Computer Science, **KwangWoon University**
 - 🔭 Interests: **Visual SLAM**, **3D Reconstruction**, **2D/3D Computer Vision**, **Deep Learning Optimization**
